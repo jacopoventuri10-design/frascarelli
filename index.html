@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dalma Frascarelli — Candidatura CNAM 2026 · V Collegio · Accademie di Belle Arti</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Newsreader (Editorial Serif), Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Newsreader"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        paper: '#FAF9F6',
+                        surface: '#F4F1EA',
+                        ink: '#1A1918',
+                        muted: '#5C5954',
+                        borderwarm: '#E6E1D6',
+                        navy: '#1E2D3D',
+                        terracotta: '#8A3324',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-paper: #FAF9F6;
+            --bg-surface: #F4F1EA;
+            --text-ink: #1A1918;
+            --text-muted: #5C5954;
+            --border-warm: #E6E1D6;
+            --accent-primary: #1E2D3D;
+            --accent-secondary: #8A3324;
+        }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--text-ink);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.68;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .font-editorial {
+            font-family: 'Newsreader', Georgia, serif;
+        }
+
+        .tab-panel {
+            animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] .chevron-icon {
+            transform: rotate(180deg);
+        }
+
+        ::-webkit-scrollbar {
+            width: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF9F6;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D5CFC2;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="selection:bg-terracotta selection:text-paper">
+
+    <!-- =======================================================================
+         1. STICKY TOP HEADER
+    ======================================================================= -->
+    <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-borderwarm">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+            <!-- Identità Candidata -->
+            <a href="#" class="flex items-center gap-3.5 group">
+                <div class="w-10 h-10 rounded-lg bg-terracotta text-paper flex items-center justify-center font-serif font-semibold text-lg tracking-tight shadow-2xs group-hover:bg-navy transition-colors">
+                    DF
+                </div>
+                <div>
+                    <div class="font-serif font-semibold text-xl leading-none text-ink tracking-tight">Dalma Frascarelli</div>
+                    <div class="text-[11px] sm:text-xs text-muted font-medium mt-1">Candidatura CNAM 2026 · V Collegio – Accademie di Belle Arti</div>
+                </div>
+            </a>
+
+            <!-- Navigazione Desktop -->
+            <nav aria-label="Navigazione principale" class="hidden lg:flex items-center gap-6 text-[13px] font-medium text-muted">
+                <a href="#chi-sono" class="hover:text-terracotta transition-colors py-1">Chi sono</a>
+                <a href="#cosa-porto" class="hover:text-terracotta transition-colors py-1">Cosa porto</a>
+                <a href="#perche" class="hover:text-terracotta transition-colors py-1">Perché</a>
+                <a href="#programma" class="hover:text-terracotta transition-colors py-1">Programma</a>
+                <a href="#percorso" class="hover:text-terracotta transition-colors py-1">Percorso</a>
+                <a href="#cnam" class="hover:text-terracotta transition-colors py-1">Il CNAM</a>
+            </nav>
+
+            <!-- Bottone Menu Mobile -->
+            <button id="mobile-toggle" aria-label="Apri menu di navigazione" aria-expanded="false" class="lg:hidden p-2.5 rounded-lg border border-borderwarm text-ink hover:bg-surface transition-colors">
+                <i class="fa-solid fa-bars text-base"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Espandibile -->
+        <div id="mobile-nav" class="hidden lg:hidden bg-surface border-b border-borderwarm px-6 py-4 space-y-2.5">
+            <a href="#chi-sono" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Chi sono</a>
+            <a href="#cosa-porto" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Cosa porto</a>
+            <a href="#perche" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Perché</a>
+            <a href="#programma" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Programma</a>
+            <a href="#percorso" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Percorso</a>
+            <a href="#cnam" class="mobile-nav-link block py-1.5 text-sm font-medium text-ink hover:text-terracotta">Il CNAM</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===================================================================
+             2. HERO SECTION
+        =================================================================== -->
+        <section class="pt-14 pb-16 md:pt-24 md:pb-24 border-b border-borderwarm">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
+
+                    <!-- Colonna Sinistra: Titolo & Intro -->
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-borderwarm font-mono text-[11px] sm:text-xs font-medium text-terracotta tracking-tight mb-7 shadow-2xs">
+                            <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+                            <span>Candidatura al CNAM 2026 · V Collegio · Accademie di Belle Arti</span>
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl md:text-[54px] leading-[1.09] tracking-tight text-ink font-normal mb-6">
+                            Mi candido per rappresentare al CNAM il <em class="italic font-normal text-terracotta">V Collegio</em> delle Accademie di Belle Arti.
+                        </h1>
+
+                        <p class="text-sm sm:text-base font-medium text-ink/85 mb-4 leading-relaxed">
+                            Conservazione, valorizzazione e tutela dei patrimoni artistici — Discipline storiche, delle scienze sociali ed umane, linguistiche, del diritto ed economiche.
+                        </p>
+
+                        <p class="text-sm sm:text-base text-muted font-normal leading-relaxed mb-9 max-w-2xl">
+                            Porto in Consiglio un’esperienza pluridecennale maturata nelle Accademie di Palermo, Macerata, Firenze, Napoli e Roma, unendo la ricerca storico-artistica alla guida istituzionale, all’assicurazione della qualità ANVUR, ai Dottorati di Ricerca AFAM e ai progetti internazionali.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                            <a href="#programma" class="inline-flex items-center justify-center gap-2.5 bg-terracotta hover:bg-[#72281B] text-paper px-6 py-3.5 rounded-xl text-sm font-semibold transition-all shadow-xs">
+                                <span>Leggi i 5 punti del programma</span>
+                                <i class="fa-solid fa-arrow-down text-xs"></i>
+                            </a>
+                            <a href="curriculum_2025_2.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-surface text-ink border border-borderwarm px-6 py-3.5 rounded-xl text-sm font-semibold transition-all">
+                                <i class="fa-regular fa-file-pdf text-terracotta"></i>
+                                <span>Consulta il Curriculum (PDF)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Colonna Destra: Profile Card -->
+                    <aside class="lg:col-span-5">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-xs">
+                            <div class="flex items-start justify-between gap-4 pb-5 mb-5 border-b border-borderwarm">
+                                <div>
+                                    <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta font-medium">Profilo Candidata</span>
+                                    <h2 class="font-serif text-2xl sm:text-3xl text-ink mt-1">Dalma Frascarelli</h2>
+                                    <p class="text-xs sm:text-sm text-muted mt-1 leading-snug">
+                                        Docente ordinaria di Storia dell’Arte Moderna · Direttrice dell’Accademia di Belle Arti di Roma
+                                    </p>
+                                </div>
+                                <div class="w-11 h-11 rounded-xl bg-surface border border-borderwarm flex items-center justify-center shrink-0 text-terracotta">
+                                    <i class="fa-solid fa-landmark text-base"></i>
+                                </div>
+                            </div>
+
+                            <!-- Badge Pills Milestones -->
+                            <div class="space-y-3">
+                                <div class="text-xs font-semibold uppercase tracking-wider text-muted mb-2">Tappe e incarichi chiave</div>
+
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-terracotta/10 text-terracotta border border-terracotta/20 text-xs font-semibold">
+                                        <i class="fa-solid fa-award text-[11px]"></i>
+                                        Direttrice ABA Roma (dal 1° novembre 2026)
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-regular fa-calendar-check text-muted text-[11px]"></i>
+                                        In ruolo dal 1995 (I fascia dal 2021)
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-solid fa-building-columns text-muted text-[11px]"></i>
+                                        Accademie di Palermo, Macerata, Firenze, Napoli e Roma
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-solid fa-clipboard-check text-muted text-[11px]"></i>
+                                        Esperto disciplinare ANVUR AFAM dal 2018
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-solid fa-graduation-cap text-muted text-[11px]"></i>
+                                        Coord. Dottorato AFAM &amp; Curriculum DIN Tor Vergata
+                                    </span>
+
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface text-ink border border-borderwarm text-xs font-medium">
+                                        <i class="fa-solid fa-globe text-muted text-[11px]"></i>
+                                        Resp. Progetto Turandot &amp; WP PNRR EAR
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Link diretto al Curriculum -->
+                            <div class="mt-6 pt-4 border-t border-borderwarm">
+                                <a href="curriculum_2025_2.pdf" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between w-full px-3.5 py-2.5 rounded-xl bg-paper hover:bg-surface border border-borderwarm text-xs font-semibold text-ink transition-colors">
+                                    <span class="flex items-center gap-2">
+                                        <i class="fa-regular fa-file-pdf text-terracotta"></i>
+                                        <span>Curriculum scientifico e professionale (PDF)</span>
+                                    </span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[11px] text-muted"></i>
+                                </a>
+                            </div>
+
+                            <div class="mt-5 pt-4 border-t border-borderwarm flex items-center justify-between text-xs text-muted">
+                                <span>Collegio elettorale: <strong class="text-ink">V Collegio</strong></span>
+                                <span class="font-mono px-2.5 py-0.5 rounded-md bg-surface border border-borderwarm text-ink">AFAM · ABA</span>
+                            </div>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             3. KEY METRICS STRIP
+        =================================================================== -->
+        <section id="metriche" aria-label="Numeri chiave del percorso" class="bg-navy text-paper py-12 sm:py-14 border-b border-borderwarm">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            <span class="counter" data-target="1995" data-plain="true">1995</span>
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Ingresso in ruolo nelle Accademie di Belle Arti (concorso nazionale 1992)
+                        </div>
+                    </div>
+
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            <span class="counter" data-target="5">0</span>
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Accademie di Belle Arti in cui ha insegnato (Palermo, Macerata, Firenze, Napoli, Roma)
+                        </div>
+                    </div>
+
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            <span class="counter" data-target="13">0</span>
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Anni negli organi di governo dell’ABA Roma (Consiglio Accademico, CdA, Vicedirezione, Direzione)
+                        </div>
+                    </div>
+
+                    <div class="border-l-2 border-terracotta pl-4">
+                        <div class="font-serif text-4xl sm:text-5xl font-medium tracking-tight">
+                            <span class="counter" data-target="2018" data-plain="true">2018</span>
+                        </div>
+                        <div class="text-xs sm:text-sm text-stone-300 mt-1.5 font-normal leading-snug">
+                            Esperto disciplinare ANVUR per il comparto dell’Alta Formazione Artistica e Musicale
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             4. SEZIONE "CHI SONO"
+        =================================================================== -->
+        <section id="chi-sono" class="py-20 md:py-28 border-b border-borderwarm">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+
+                    <!-- Colonna Sinistra: Biografia integrale fedele al documento -->
+                    <div class="lg:col-span-7">
+                        <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Profilo e Storia</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-6 leading-tight">
+                            Chi sono
+                        </h2>
+
+                        <div class="space-y-4 text-sm sm:text-base text-muted leading-relaxed">
+                            <p>
+                                Sono entrata nel sistema delle Accademie di Belle Arti nel <strong class="text-ink font-semibold">1995</strong> come assistente di ruolo, dopo aver vinto il concorso nazionale a cattedre nel <strong class="text-ink font-semibold">1992</strong> e aver maturato importanti esperienze di didattica museale e catalogazione scientifica presso le Soprintendenze e i Musei Nazionali di Roma.
+                            </p>
+                            <p>
+                                Da allora ho insegnato in diverse istituzioni – <strong class="text-ink font-semibold">Palermo, Macerata, Firenze</strong> e per quattordici anni all’<strong class="text-ink font-semibold">Accademia di Belle Arti di Napoli</strong> – fino all’approdo all’<strong class="text-ink font-semibold">Accademia di Belle Arti di Roma</strong> nel <strong class="text-ink font-semibold">2013</strong>, dove oggi sono docente ordinaria di <strong class="text-ink font-semibold">Storia dell’Arte Moderna</strong> e, dal <strong class="text-ink font-semibold">1° novembre 2026</strong>, <strong class="text-ink font-semibold">Direttrice</strong>.
+                            </p>
+                            <p>
+                                Il mio percorso formativo e scientifico unisce la ricerca storico-artistica al dialogo interdisciplinare. Dopo la laurea in Lettere (110 e lode) e il diploma di Specializzazione con lode alla <strong class="text-ink font-semibold">Sapienza Università di Roma</strong>, ho conseguito il <strong class="text-ink font-semibold">Dottorato di Ricerca</strong> in Strumenti e Metodi per la Storia dell’Arte e l’<strong class="text-ink font-semibold">Abilitazione Scientifica Nazionale</strong> alle funzioni di professore associato (settore 10/B1).
+                            </p>
+                            <p>
+                                Negli ultimi tredici anni, all’interno dell’Accademia di Belle Arti di Roma, ho affiancato all’attività didattica e scientifica un impegno diretto nel governo e nello sviluppo dell’istituzione: ho ricoperto gli incarichi di <strong class="text-ink font-semibold">Vicedirettrice (2013–2019 e dal 2023)</strong>, membro del <strong class="text-ink font-semibold">Consiglio Accademico</strong> e componente del <strong class="text-ink font-semibold">Consiglio di Amministrazione</strong>. Dal <strong class="text-ink font-semibold">2018</strong> sono <strong class="text-ink font-semibold">esperto disciplinare ANVUR</strong> per il comparto AFAM.
+                            </p>
+                            <p>
+                                Ho inoltre dedicato particolare attenzione al consolidamento della ricerca e dell’internazionalizzazione, ricoprendo il ruolo di <strong class="text-ink font-semibold">Responsabile dei Dottorati di ricerca e Terza Missione</strong>, Coordinatrice del Dottorato in <strong class="text-ink font-semibold">Culture, pratiche e comunicazione delle arti visive</strong>, responsabile del curriculum New Media nel Dottorato di Interesse Nazionale con l’Università di Roma <strong class="text-ink font-semibold">"Tor Vergata"</strong>, responsabile del <strong class="text-ink font-semibold">Progetto Turandot</strong> e coordinatrice del Work Package <strong class="text-ink font-semibold">Artistic Research Hub</strong> nell’ambito del progetto <strong class="text-ink font-semibold">PNRR EAR – Enacting Artistic Research</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Colonna Destra: Ambiti e competenze per il Consiglio -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-xs">
+                            <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta font-medium">Aree di intervento</span>
+                            <h3 class="font-serif text-2xl text-ink mt-1 mb-2">Ambiti e competenze per il Consiglio</h3>
+                            <p class="text-xs sm:text-sm text-muted mb-6">
+                                Un profilo costruito tra ricerca storico-artistica, governo delle Accademie, valutazione ANVUR e coordinamento di dottorati e reti internazionali.
+                            </p>
+
+                            <div class="space-y-4">
+                                <!-- Area 1 -->
+                                <div class="bg-paper p-4 sm:p-5 rounded-xl border border-borderwarm">
+                                    <div class="flex items-center gap-3 mb-2">
+                                        <div class="w-8 h-8 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-building-columns text-xs"></i>
+                                        </div>
+                                        <h4 class="font-semibold text-sm text-ink">Governo e Assicurazione della Qualità</h4>
+                                    </div>
+                                    <p class="text-xs text-muted leading-relaxed">
+                                        Direttrice, Vicedirettrice, componente del Consiglio Accademico e del CdA all’ABA di Roma; esperto disciplinare ANVUR AFAM dal 2018.
+                                    </p>
+                                </div>
+
+                                <!-- Area 2 -->
+                                <div class="bg-paper p-4 sm:p-5 rounded-xl border border-borderwarm">
+                                    <div class="flex items-center gap-3 mb-2">
+                                        <div class="w-8 h-8 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-microscope text-xs"></i>
+                                        </div>
+                                        <h4 class="font-semibold text-sm text-ink">Dottorati AFAM e Progetti PNRR</h4>
+                                    </div>
+                                    <p class="text-xs text-muted leading-relaxed">
+                                        Coordinatrice del Dottorato ABA Roma, responsabile curriculum DIN con Tor Vergata e coordinatrice WP4 nel progetto PNRR EAR – Enacting Artistic Research.
+                                    </p>
+                                </div>
+
+                                <!-- Area 3 -->
+                                <div class="bg-paper p-4 sm:p-5 rounded-xl border border-borderwarm">
+                                    <div class="flex items-center gap-3 mb-2">
+                                        <div class="w-8 h-8 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-landmark-dome text-xs"></i>
+                                        </div>
+                                        <h4 class="font-semibold text-sm text-ink">Patrimonio, Musei e Ricerca</h4>
+                                    </div>
+                                    <p class="text-xs text-muted leading-relaxed">
+                                        Esperienze presso Soprintendenze e Musei Nazionali, docenza di Storia dell’Arte Moderna e Museologia, monografie e curatele scientifiche.
+                                    </p>
+                                </div>
+
+                                <!-- Area 4 -->
+                                <div class="bg-paper p-4 sm:p-5 rounded-xl border border-borderwarm">
+                                    <div class="flex items-center gap-3 mb-2">
+                                        <div class="w-8 h-8 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-globe text-xs"></i>
+                                        </div>
+                                        <h4 class="font-semibold text-sm text-ink">Internazionalizzazione e Accoglienza</h4>
+                                    </div>
+                                    <p class="text-xs text-muted leading-relaxed">
+                                        Responsabile del Progetto Internazionale Turandot e del Foundation Course per studenti stranieri presso l’Accademia di Belle Arti di Roma.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             5. SEZIONE "COSA PORTO" — 4 PILASTRI
+        =================================================================== -->
+        <section id="cosa-porto" class="py-20 md:py-28 border-b border-borderwarm bg-surface/60">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="max-w-3xl mb-12">
+                    <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Il contributo al V Collegio · Conservazione, valorizzazione e tutela dei patrimoni artistici</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-4">
+                        Cosa porto
+                    </h2>
+                    <p class="text-sm sm:text-base text-muted leading-relaxed">
+                        Vorrei mettere questa esperienza pluridecennale a disposizione di una rappresentanza autorevole, capace di ascoltare le diverse realtà del V Collegio e di tradurne le istanze nei tavoli ministeriali.
+                    </p>
+                </div>
+
+                <!-- 4 Card Strutturate -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Card 1 -->
+                    <article class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-2xs">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-11 h-11 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center">
+                                <i class="fa-solid fa-scale-balanced text-base"></i>
+                            </div>
+                            <span class="font-mono text-xs text-muted">01 / Governance e Qualità</span>
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-3">Esperienza diretta nella gestione AFAM</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Porto l’esperienza di chi ha vissuto dall’interno tutti gli organi di governo delle Accademie (Consiglio Accademico, CdA, Vicedirezione e Direzione) e conosce a fondo le dinamiche della valutazione e dell’accreditamento grazie all’attività di esperto disciplinare ANVUR.
+                        </p>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-2xs">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-11 h-11 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center">
+                                <i class="fa-solid fa-flask text-base"></i>
+                            </div>
+                            <span class="font-mono text-xs text-muted">02 / Ricerca e Dottorati</span>
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-3">Sviluppo della ricerca artistica e PNRR</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Porto competenze maturate nell’avvio e nel coordinamento dei nuovi Dottorati di Ricerca AFAM, dei dottorati di interesse nazionale e dei grandi progetti finanziati dal PNRR, per consolidare il riconoscimento della ricerca nelle Accademie.
+                        </p>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-2xs">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-11 h-11 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center">
+                                <i class="fa-solid fa-diagram-project text-base"></i>
+                            </div>
+                            <span class="font-mono text-xs text-muted">03 / Dialogo Disciplinare e Reti</span>
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-3">Sinergia tra discipline umanistiche, arti e territorio</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Porto una consolidata rete di collaborazioni tra Accademie, Università, Istituti di ricerca e Soprintendenze. Credo nel valore delle discipline storiche, umane e teoriche come asse portante della formazione artistica e del pensiero critico.
+                        </p>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="bg-white rounded-2xl p-6 sm:p-8 border border-borderwarm shadow-2xs">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-11 h-11 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center">
+                                <i class="fa-solid fa-compass text-base"></i>
+                            </div>
+                            <span class="font-mono text-xs text-muted">04 / Internazionalizzazione e Metodo</span>
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-3">Apertura e visione strategica</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Porto l’esperienza maturata nella gestione dei programmi di mobilità e accoglienza internazionale (Progetto Turandot, Foundation Course) unita a un metodo di lavoro basato sul confronto istituzionale e sulla condivisione delle buone pratiche.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             6. SEZIONE "PERCHÉ QUESTA CANDIDATURA" — EDITORIAL MANIFESTO BANNER
+        =================================================================== -->
+        <section id="perche" class="py-20 md:py-24 border-b border-borderwarm">
+            <div class="max-w-5xl mx-auto px-5 sm:px-8">
+                <div class="bg-white rounded-3xl p-8 sm:p-12 md:p-14 border border-borderwarm shadow-xs relative overflow-hidden">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-10 h-1 bg-terracotta rounded-full"></span>
+                        <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Perché questa candidatura</span>
+                    </div>
+
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-[42px] text-ink leading-tight mb-6">
+                        Un sistema AFAM protagonista della formazione superiore
+                    </h2>
+
+                    <blockquote class="font-serif italic text-xl sm:text-2xl text-terracotta leading-snug mb-6 pl-5 border-l-2 border-terracotta">
+                        “L’AFAM ha bisogno di consolidare la propria autonomia, vedere pienamente riconosciuta la specificità della propria ricerca ed essere messo nelle condizioni di governare il cambiamento.”
+                    </blockquote>
+
+                    <div class="space-y-4 text-sm sm:text-base text-muted leading-relaxed">
+                        <p>
+                            Il sistema AFAM sta attraversando una fase cruciale legata all’avvio dei dottorati di ricerca, all’assicurazione della qualità, alla revisione degli ordinamenti e alla sostenibilità degli organici. Affrontare queste sfide richiede una profonda conoscenza normativa e gestionale, capace di coniugare la tutela delle specificità delle Accademie di Belle Arti con la piena equiparazione al sistema universitario.
+                        </p>
+                        <p class="text-ink font-medium">
+                            Mi candido al CNAM per portare nei luoghi decisionali una visione costruita sul campo, frutto del lavoro quotidiano nella didattica, nella ricerca e nella guida delle istituzioni.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             7. SEZIONE "IL PROGRAMMA" — INTERACTIVE TABBED INTERFACE (5 PUNTI)
+        =================================================================== -->
+        <section id="programma" class="py-20 md:py-28 border-b border-borderwarm bg-surface/40">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="max-w-3xl mb-10">
+                    <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Proposte operative</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-3">
+                        Il Programma
+                    </h2>
+                    <p class="text-sm sm:text-base text-muted">
+                        Cinque direttrici programmatiche per rafforzare il ruolo delle Accademie, consolidare la ricerca e valorizzare le discipline del V Collegio.
+                    </p>
+                </div>
+
+                <!-- Tab Controls (Accessibili da tastiera) -->
+                <div role="tablist" aria-label="Punti del programma CNAM" class="flex flex-wrap gap-2.5 mb-8">
+                    <button role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1" data-tab="1" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-terracotta text-paper shadow-xs">
+                        1. Ricerca AFAM e Dottorati
+                    </button>
+                    <button role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" data-tab="2" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-muted hover:text-ink border border-borderwarm">
+                        2. Qualità e semplificazione
+                    </button>
+                    <button role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3" data-tab="3" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-muted hover:text-ink border border-borderwarm">
+                        3. Ordinamenti e V Collegio
+                    </button>
+                    <button role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4" data-tab="4" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-muted hover:text-ink border border-borderwarm">
+                        4. Organici e internazionalizzazione
+                    </button>
+                    <button role="tab" aria-selected="false" aria-controls="panel-5" id="tab-5" data-tab="5" class="tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-muted hover:text-ink border border-borderwarm">
+                        5. Orario di servizio docenti teorici
+                    </button>
+                </div>
+
+                <!-- Tab Panels Container -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 border border-borderwarm shadow-xs">
+
+                    <!-- Panel 1: Ricerca AFAM e Dottorati -->
+                    <div id="panel-1" role="tabpanel" aria-labelledby="tab-1" class="tab-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <div class="font-mono text-xs uppercase tracking-widest text-terracotta mb-2">Punto 01</div>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Ricerca AFAM e Dottorati</h3>
+                            <p class="text-sm sm:text-base text-muted leading-relaxed mb-6">
+                                L’istituzione dei dottorati di ricerca rappresenta una svolta storica per il comparto, ma necessita di regole chiare, risorse strutturali e criteri di valutazione adeguati alla produzione artistica e teorica delle Accademie.
+                            </p>
+                            <ul class="space-y-3.5 text-sm text-ink/90">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Consolidare il sistema dei dottorati AFAM e favorire le reti interistituzionali e i dottorati di interesse nazionale tra Accademie, Università ed enti di ricerca.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Definire criteri di valutazione della ricerca che valorizzino tanto la produzione scientifica quanto la ricerca <em>practice-led</em>, garantendo finanziamenti stabili oltre la scadenza dei progetti PNRR.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="bg-surface p-6 sm:p-7 rounded-2xl border border-borderwarm">
+                                <i class="fa-solid fa-quote-left text-terracotta text-xl mb-3 block"></i>
+                                <p class="font-serif italic text-xl text-ink leading-snug mb-4">
+                                    “Il futuro delle Accademie passa dal pieno riconoscimento della ricerca artistica e teorica come pilastro dell’Alta Formazione.”
+                                </p>
+                                <div class="font-mono text-[11px] font-medium text-muted uppercase tracking-wider">Priorità · Ricerca e Terza Missione</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 2: Qualità, accreditamento e semplificazione -->
+                    <div id="panel-2" role="tabpanel" aria-labelledby="tab-2" class="tab-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <div class="font-mono text-xs uppercase tracking-widest text-terracotta mb-2">Punto 02</div>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Qualità, accreditamento e semplificazione</h3>
+                            <p class="text-sm sm:text-base text-muted leading-relaxed mb-6">
+                                I processi di assicurazione della qualità e di accreditamento ANVUR rappresentano un passaggio fondamentale per la crescita del sistema AFAM, ma devono essere accompagnati da regole proporzionate alle dimensioni e alle specificità organizzative delle singole istituzioni.
+                            </p>
+                            <ul class="space-y-3.5 text-sm text-ink/90">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Promuovere procedure di accreditamento e valutazione periodica chiare, sostenibili e calibrate sulle reali caratteristiche delle Accademie di Belle Arti, evitando aggravi burocratici non necessari.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Sostenere la semplificazione amministrativa e il rafforzamento degli uffici tecnici e gestionali per accompagnare efficacemente gli organi di governo e i docenti nei processi di qualità.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="bg-surface p-6 sm:p-7 rounded-2xl border border-borderwarm">
+                                <i class="fa-solid fa-quote-left text-terracotta text-xl mb-3 block"></i>
+                                <p class="font-serif italic text-xl text-ink leading-snug mb-4">
+                                    “La cultura della qualità deve essere uno strumento di crescita e autonomia per le Accademie, non un ostacolo burocratico all’attività didattica e artistica.”
+                                </p>
+                                <div class="font-mono text-[11px] font-medium text-muted uppercase tracking-wider">Priorità · Governance e Assicurazione della Qualità</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 3: Ordinamenti didattici e ruolo del V Collegio -->
+                    <div id="panel-3" role="tabpanel" aria-labelledby="tab-3" class="tab-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <div class="font-mono text-xs uppercase tracking-widest text-terracotta mb-2">Punto 03</div>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Ordinamenti didattici e ruolo del V Collegio</h3>
+                            <p class="text-sm sm:text-base text-muted leading-relaxed mb-6">
+                                Le discipline storiche, delle scienze sociali ed umane, linguistiche, del diritto ed economiche costituiscono un presidio culturale indispensabile per fornire agli studenti strumenti critici, metodologici e progettuali adeguati alle sfide contemporanee.
+                            </p>
+                            <ul class="space-y-3.5 text-sm text-ink/90">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Tutelare e valorizzare il peso formativo delle discipline del V Collegio nella revisione degli ordinamenti didattici di primo e secondo livello, favorendo l’integrazione tra saperi teorici, nuove tecnologie, comunicazione e valorizzazione del patrimonio.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Promuovere percorsi formativi interdisciplinari e aggiornati ai nuovi linguaggi delle arti visive e dei media, mantenendo salda la qualità scientifica dell’insegnamento.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="bg-surface p-6 sm:p-7 rounded-2xl border border-borderwarm">
+                                <i class="fa-solid fa-quote-left text-terracotta text-xl mb-3 block"></i>
+                                <p class="font-serif italic text-xl text-ink leading-snug mb-4">
+                                    “Senza il pensiero critico, storico e metodologico non può esserci vera innovazione nei linguaggi della produzione artistica.”
+                                </p>
+                                <div class="font-mono text-[11px] font-medium text-muted uppercase tracking-wider">Priorità · Offerta Formativa e Didattica</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 4: Organici, reclutamento e internazionalizzazione -->
+                    <div id="panel-4" role="tabpanel" aria-labelledby="tab-4" class="tab-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <div class="font-mono text-xs uppercase tracking-widest text-terracotta mb-2">Punto 04</div>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Organici, reclutamento e internazionalizzazione</h3>
+                            <p class="text-sm sm:text-base text-muted leading-relaxed mb-6">
+                                La tenuta e lo sviluppo delle Accademie dipendono dalla stabilità del corpo docente, dalla trasparenza delle procedure di reclutamento e dalla capacità di attrarre studenti e progetti su scala internazionale.
+                            </p>
+                            <ul class="space-y-3.5 text-sm text-ink/90">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Contrastare ogni riduzione delle facoltà assunzionali e sostenere il potenziamento degli organici (docenti e personale TA), garantendo procedure di reclutamento trasparenti, rapide e rispondenti alle esigenze didattiche delle istituzioni.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Potenziare gli strumenti di internazionalizzazione, i programmi di mobilità e i percorsi di accoglienza per studenti stranieri (come il progetto Turandot e i Foundation Course), rafforzando il ruolo delle Accademie italiane nello spazio europeo dell’istruzione superiore.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="bg-surface p-6 sm:p-7 rounded-2xl border border-borderwarm">
+                                <i class="fa-solid fa-quote-left text-terracotta text-xl mb-3 block"></i>
+                                <p class="font-serif italic text-xl text-ink leading-snug mb-4">
+                                    “Investire stabilmente sulle persone e sull’apertura internazionale significa garantire il futuro delle Accademie di Belle Arti.”
+                                </p>
+                                <div class="font-mono text-[11px] font-medium text-muted uppercase tracking-wider">Priorità · Organici e Apertura Internazionale</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 5: Orario di servizio docenti teorici -->
+                    <div id="panel-5" role="tabpanel" aria-labelledby="tab-5" class="tab-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7">
+                            <div class="font-mono text-xs uppercase tracking-widest text-terracotta mb-2">Punto 05</div>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Orario di servizio docenti teorici</h3>
+                            <p class="text-sm sm:text-base text-muted leading-relaxed mb-6">
+                                Riesaminare l’orario di servizio per le materie teoriche, che deve essere equiparato agli insegnamenti paritetici universitari, riconoscendo almeno <strong class="text-ink font-semibold">1000 ore di ricerca</strong> a fronte delle sole <strong class="text-ink font-semibold">74 riconosciute</strong>.
+                            </p>
+                            <ul class="space-y-3.5 text-sm text-ink/90">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Equiparazione del monte ore e dell’impegno didattico delle discipline teoriche agli insegnamenti paritetici universitari.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-terracotta mt-1"></i>
+                                    <span>Riconoscimento strutturale di almeno 1000 ore dedicate all’attività di ricerca, superando l’attuale limite delle 74 ore riconosciute.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="bg-surface p-6 sm:p-7 rounded-2xl border border-borderwarm">
+                                <i class="fa-solid fa-quote-left text-terracotta text-xl mb-3 block"></i>
+                                <p class="font-serif italic text-xl text-ink leading-snug mb-4">
+                                    “Equiparare l’orario di servizio delle materie teoriche agli insegnamenti universitari, riconoscendo almeno 1000 ore di ricerca.”
+                                </p>
+                                <div class="font-mono text-[11px] font-medium text-muted uppercase tracking-wider">Priorità · Stato Giuridico e Ricerca</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             8. SEZIONE "PERCORSO E INCARICHI" — INTERACTIVE ACCORDION TIMELINE
+        =================================================================== -->
+        <section id="percorso" class="py-20 md:py-28 border-b border-borderwarm">
+            <div class="max-w-4xl mx-auto px-5 sm:px-8">
+                <div class="mb-12">
+                    <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Biografia professionale e accademica</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-3">
+                        Percorso e incarichi
+                    </h2>
+                    <p class="text-sm sm:text-base text-muted">
+                        Esplora le tappe della formazione, della docenza nelle Accademie di Belle Arti, degli incarichi di governo e dei progetti di ricerca coordinati.
+                    </p>
+                </div>
+
+                <!-- Vertical Timeline -->
+                <div class="relative pl-6 sm:pl-8 border-l-2 border-borderwarm space-y-5">
+
+                    <!-- Item 1: Novembre 2026 -->
+                    <details open class="group bg-white rounded-2xl border border-borderwarm p-5 sm:p-6 shadow-2xs relative">
+                        <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-terracotta border-4 border-paper"></span>
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer">
+                            <div class="flex flex-wrap items-center gap-3">
+                                <span class="font-mono px-3 py-1 rounded-lg bg-terracotta text-paper text-xs font-medium">Novembre 2026</span>
+                                <h3 class="font-serif text-xl sm:text-2xl text-ink">Direttrice · Accademia di Belle Arti di Roma</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-down chevron-icon text-xs text-muted transition-transform duration-200 shrink-0"></i>
+                        </summary>
+                        <div class="mt-4 pt-4 border-t border-borderwarm text-sm text-muted leading-relaxed">
+                            Assume la guida dell’<strong class="text-ink">Accademia di Belle Arti di Roma</strong>, dopo aver ricoperto i ruoli di Vicedirettrice (<strong class="text-ink">2013–2019 e 2023–2026</strong>), membro del Consiglio di Amministrazione (<strong class="text-ink">2021–2025</strong>) e del Consiglio Accademico.
+                        </div>
+                    </details>
+
+                    <!-- Item 2: 2021 — Oggi -->
+                    <details open class="group bg-white rounded-2xl border border-borderwarm p-5 sm:p-6 shadow-2xs relative">
+                        <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-navy border-4 border-paper"></span>
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer">
+                            <div class="flex flex-wrap items-center gap-3">
+                                <span class="font-mono px-3 py-1 rounded-lg bg-surface border border-borderwarm text-ink text-xs font-medium">2021 — Oggi</span>
+                                <h3 class="font-serif text-xl sm:text-2xl text-ink">Dottorati di Ricerca e Progetti PNRR</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-down chevron-icon text-xs text-muted transition-transform duration-200 shrink-0"></i>
+                        </summary>
+                        <div class="mt-4 pt-4 border-t border-borderwarm text-sm text-muted leading-relaxed">
+                            Responsabile dei Dottorati di ricerca e Terza Missione e Coordinatrice del Dottorato in <strong class="text-ink">Culture, pratiche e comunicazione delle arti visive</strong> (ABA Roma); responsabile del curriculum <strong class="text-ink">New Media</strong> nel Dottorato Nazionale in Scienze del Patrimonio Culturale (Tor Vergata – ABA Roma) e coordinatrice del <strong class="text-ink">WP4</strong> nel progetto <strong class="text-ink">PNRR EAR – Enacting Artistic Research</strong>.
+                        </div>
+                    </details>
+
+                    <!-- Item 3: 2018 — Oggi -->
+                    <details open class="group bg-white rounded-2xl border border-borderwarm p-5 sm:p-6 shadow-2xs relative">
+                        <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-navy border-4 border-paper"></span>
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer">
+                            <div class="flex flex-wrap items-center gap-3">
+                                <span class="font-mono px-3 py-1 rounded-lg bg-surface border border-borderwarm text-ink text-xs font-medium">2018 — Oggi</span>
+                                <h3 class="font-serif text-xl sm:text-2xl text-ink">Valutazione e Rappresentanza Istituzionale</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-down chevron-icon text-xs text-muted transition-transform duration-200 shrink-0"></i>
+                        </summary>
+                        <div class="mt-4 pt-4 border-t border-borderwarm text-sm text-muted leading-relaxed">
+                            <strong class="text-ink">Esperto disciplinare ANVUR</strong> per il comparto dell’Alta Formazione Artistica e Musicale. Membro della Consulta per l’emissione delle carte-valori postali e filatelia (<strong class="text-ink">MiSE</strong>) su designazione del <strong class="text-ink">MUR</strong> e componente di numerosi comitati scientifici nazionali e internazionali.
+                        </div>
+                    </details>
+
+                    <!-- Item 4: 2013 — Oggi -->
+                    <details class="group bg-white rounded-2xl border border-borderwarm p-5 sm:p-6 shadow-2xs relative">
+                        <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-navy border-4 border-paper"></span>
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer">
+                            <div class="flex flex-wrap items-center gap-3">
+                                <span class="font-mono px-3 py-1 rounded-lg bg-surface border border-borderwarm text-ink text-xs font-medium">2013 — Oggi</span>
+                                <h3 class="font-serif text-xl sm:text-2xl text-ink">Docenza ordinaria e Internazionalizzazione · ABA Roma</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-down chevron-icon text-xs text-muted transition-transform duration-200 shrink-0"></i>
+                        </summary>
+                        <div class="mt-4 pt-4 border-t border-borderwarm text-sm text-muted leading-relaxed">
+                            Docente di ruolo di <strong class="text-ink">Storia dell’Arte Moderna</strong> presso l’Accademia di Belle Arti di Roma (in <strong class="text-ink">I fascia dal 2021</strong>) e Responsabile del <strong class="text-ink">Progetto Internazionale Turandot</strong> e del <strong class="text-ink">Foundation Course</strong> per studenti stranieri.
+                        </div>
+                    </details>
+
+                    <!-- Item 5: 1995 — 2013 -->
+                    <details class="group bg-white rounded-2xl border border-borderwarm p-5 sm:p-6 shadow-2xs relative">
+                        <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-navy border-4 border-paper"></span>
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer">
+                            <div class="flex flex-wrap items-center gap-3">
+                                <span class="font-mono px-3 py-1 rounded-lg bg-surface border border-borderwarm text-ink text-xs font-medium">1995 — 2013</span>
+                                <h3 class="font-serif text-xl sm:text-2xl text-ink">Docenza nelle Accademie di Belle Arti italiane</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-down chevron-icon text-xs text-muted transition-transform duration-200 shrink-0"></i>
+                        </summary>
+                        <div class="mt-4 pt-4 border-t border-borderwarm text-sm text-muted leading-relaxed">
+                            Vincitrice di concorso nazionale (<strong class="text-ink">1992</strong>), inizia la carriera in ruolo come assistente nelle Accademie di <strong class="text-ink">Palermo, Macerata e Firenze</strong>, per poi ricoprire dal 1999 al 2013 la cattedra di <strong class="text-ink">Storia dell’Arte Moderna e Museologia</strong> presso l’Accademia di Belle Arti di Napoli.
+                        </div>
+                    </details>
+
+                    <!-- Item 6: Formazione e Pubblicazioni -->
+                    <details class="group bg-white rounded-2xl border border-borderwarm p-5 sm:p-6 shadow-2xs relative">
+                        <span class="absolute -left-[33px] sm:-left-[41px] top-6 w-4 h-4 rounded-full bg-navy border-4 border-paper"></span>
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer">
+                            <div class="flex flex-wrap items-center gap-3">
+                                <span class="font-mono px-3 py-1 rounded-lg bg-surface border border-borderwarm text-ink text-xs font-medium">Formazione</span>
+                                <h3 class="font-serif text-xl sm:text-2xl text-ink">Ricerca storico-artistica e Abilitazione Nazionale</h3>
+                            </div>
+                            <i class="fa-solid fa-chevron-down chevron-icon text-xs text-muted transition-transform duration-200 shrink-0"></i>
+                        </summary>
+                        <div class="mt-4 pt-4 border-t border-borderwarm text-sm text-muted leading-relaxed">
+                            Laurea in Lettere e Diploma di Specializzazione con lode, Dottorato di Ricerca alla <strong class="text-ink">Sapienza Università di Roma</strong> e Abilitazione Scientifica Nazionale per professore associato (<strong class="text-ink">10/B1</strong>). Autrice di monografie (<strong class="text-ink">Einaudi, Jaca Book, Istituto Nazionale di Studi Romani</strong>), curatele e numerosi saggi sulla storia dell’arte moderna, l’iconologia e il collezionismo.
+                        </div>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             9. SEZIONE "IL CNAM E IL V COLLEGIO"
+        =================================================================== -->
+        <section id="cnam" class="py-20 md:py-28 bg-surface/60">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="max-w-3xl mb-12">
+                    <span class="font-mono text-xs uppercase tracking-widest text-terracotta font-medium">Quadro Istituzionale</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-ink mt-2 mb-3">
+                        Il CNAM e il V Collegio
+                    </h2>
+                    <p class="text-sm sm:text-base text-muted leading-relaxed">
+                        Il Consiglio Nazionale per l’Alta Formazione Artistica e Musicale (CNAM) è l’organismo elettivo che svolge funzioni consultive e propositive nei confronti del Ministero dell’Università e della Ricerca (MUR). Contribuisce ai processi di programmazione e indirizzo del sistema AFAM, formulando pareri e proposte su ordinamenti, regolamenti, reclutamento e organizzazione dell’offerta formativa.
+                    </p>
+                </div>
+
+                <!-- 3-Column Institutional Info Block -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-7 rounded-2xl border border-borderwarm shadow-2xs">
+                        <div class="w-11 h-11 rounded-xl bg-navy text-paper flex items-center justify-center font-serif text-xl font-semibold mb-5">
+                            <i class="fa-solid fa-landmark text-base"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-2.5">Funzioni del CNAM</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Organismo elettivo con funzioni consultive e propositive nei confronti del MUR: formula pareri e proposte su ordinamenti, regolamenti, reclutamento e organizzazione dell’offerta formativa.
+                        </p>
+                    </div>
+
+                    <!-- Card 2: Il V Collegio -->
+                    <div class="bg-white p-7 rounded-2xl border border-terracotta/30 shadow-2xs">
+                        <div class="w-11 h-11 rounded-xl bg-terracotta text-paper flex items-center justify-center font-serif text-xl font-semibold mb-5">
+                            V
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-2.5">Il V Collegio</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Il <strong class="text-ink">V Collegio</strong> comprende l’area delle <strong class="text-ink">discipline storiche, discipline delle scienze sociali ed umane, linguistiche, del diritto ed economiche</strong> delle Accademie di Belle Arti.
+                        </p>
+                    </div>
+
+                    <!-- Card 3: Elezioni 2026 -->
+                    <div class="bg-white p-7 rounded-2xl border border-borderwarm shadow-2xs">
+                        <div class="w-11 h-11 rounded-xl bg-navy text-paper flex items-center justify-center font-serif text-xl font-semibold mb-5">
+                            <i class="fa-solid fa-check-to-slot text-base"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-ink mb-2.5">Elezioni CNAM 2026</h3>
+                        <p class="text-sm text-muted leading-relaxed">
+                            Le elezioni CNAM 2026 si svolgeranno online <strong class="text-ink">dalle ore 12 del 14 dicembre alle ore 12 del 16 dicembre</strong>, attraverso la <strong class="text-ink">piattaforma CINECA</strong>, con accesso mediante <strong class="text-ink">SPID o CIE</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Box Ufficiale Riferimenti MUR & CINECA -->
+                <div class="bg-white p-5 sm:p-6 rounded-2xl border border-borderwarm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm">
+                    <div class="text-muted">
+                        Le informazioni istituzionali e le date sono confermate dal portale elettorale del <strong class="text-ink">Ministero dell’Università e della Ricerca</strong>.
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 shrink-0">
+                        <a href="https://afam.mur.gov.it/CNAM/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-terracotta font-semibold hover:underline">
+                            <span>Portale Elettorale CNAM · MUR</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                        </a>
+                        <span class="text-borderwarm">|</span>
+                        <a href="https://uvote.cineca.it" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-terracotta font-semibold hover:underline">
+                            <span>Piattaforma CINECA</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =======================================================================
+         10. CLEAN INSTITUTIONAL FOOTER
+    ======================================================================= -->
+    <footer class="bg-ink text-stone-300 py-14 border-t border-stone-800">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-stone-800">
+                <!-- Colonna 1: Identità -->
+                <div class="md:col-span-5">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="w-8 h-8 rounded-md bg-terracotta text-paper flex items-center justify-center font-serif font-semibold text-sm">DF</span>
+                        <span class="font-serif text-2xl text-paper">Dalma Frascarelli</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-stone-400 leading-relaxed max-w-md">
+                        Candidatura al Consiglio Nazionale per l’Alta Formazione Artistica e Musicale (CNAM 2026) in rappresentanza del <strong class="text-stone-200 font-medium">V Collegio</strong>: Conservazione, valorizzazione e tutela dei patrimoni artistici – Discipline storiche, delle scienze sociali ed umane, linguistiche, del diritto ed economiche – Accademie di Belle Arti.
+                    </p>
+                    <div class="mt-4 text-xs text-stone-400">
+                        Docente ordinaria di Storia dell’Arte Moderna · Direttrice dell’Accademia di Belle Arti di Roma
+                    </div>
+                </div>
+
+                <!-- Colonna 2: Navigazione rapida -->
+                <div class="md:col-span-3">
+                    <div class="font-mono text-xs uppercase tracking-widest text-stone-400 mb-3">Sezioni</div>
+                    <ul class="space-y-2 text-xs sm:text-sm">
+                        <li><a href="#chi-sono" class="hover:text-paper transition-colors">Chi sono</a></li>
+                        <li><a href="#cosa-porto" class="hover:text-paper transition-colors">Cosa porto</a></li>
+                        <li><a href="#perche" class="hover:text-paper transition-colors">Perché questa candidatura</a></li>
+                        <li><a href="#programma" class="hover:text-paper transition-colors">Il Programma</a></li>
+                        <li><a href="#percorso" class="hover:text-paper transition-colors">Percorso e incarichi</a></li>
+                        <li><a href="#cnam" class="hover:text-paper transition-colors">Il CNAM e il V Collegio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonna 3: Elezioni e Riferimenti -->
+                <div class="md:col-span-4">
+                    <div class="font-mono text-xs uppercase tracking-widest text-stone-400 mb-3">Elezioni CNAM 2026</div>
+                    <ul class="space-y-2 text-xs text-stone-400">
+                        <li>• Voto online: 14 dicembre (ore 12:00) – 16 dicembre (ore 12:00)</li>
+                        <li>• Piattaforma CINECA con accesso SPID o CIE</li>
+                        <li>• <a href="https://afam.mur.gov.it/CNAM/" target="_blank" rel="noopener noreferrer" class="underline hover:text-paper">Portale elettorale CNAM · MUR</a></li>
+                        <li>• <a href="curriculum_2025_2.pdf" target="_blank" rel="noopener noreferrer" class="underline hover:text-paper">Curriculum scientifico e professionale (PDF)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+                <div>Dalma Frascarelli – Candidatura CNAM 2026 · V Collegio – Accademie di Belle Arti.</div>
+                <a href="#" class="text-stone-400 hover:text-paper transition-colors">Torna all’inizio ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =======================================================================
+         VANILLA JAVASCRIPT (Menu Mobile, Contatori KPI, Tab Programma)
+    ======================================================================= -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            /* 1. MENU MOBILE */
+            const mobileToggle = document.getElementById('mobile-toggle');
+            const mobileNav = document.getElementById('mobile-nav');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (mobileToggle && mobileNav) {
+                mobileToggle.addEventListener('click', () => {
+                    const isHidden = mobileNav.classList.toggle('hidden');
+                    mobileToggle.setAttribute('aria-expanded', String(!isHidden));
+                });
+
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileNav.classList.add('hidden');
+                        mobileToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            /* 2. ANIMAZIONE CONTATORI METRICHE ALLO SCROLL */
+            const counters = document.querySelectorAll('.counter');
+            let countersAnimated = false;
+
+            const animateCounters = () => {
+                if (countersAnimated) return;
+                countersAnimated = true;
+
+                counters.forEach(counter => {
+                    const isPlain = counter.getAttribute('data-plain') === 'true';
+                    const target = parseInt(counter.getAttribute('data-target'), 10);
+                    const suffix = counter.getAttribute('data-suffix') || '';
+
+                    if (isPlain) {
+                        counter.textContent = target + suffix;
+                        return;
+                    }
+
+                    const duration = 1100;
+                    const startTime = performance.now();
+
+                    const updateCount = (currentTime) => {
+                        const elapsed = currentTime - startTime;
+                        const progress = Math.min(elapsed / duration, 1);
+                        const easeProgress = 1 - Math.pow(1 - progress, 3);
+                        const currentVal = Math.floor(easeProgress * target);
+
+                        counter.textContent = currentVal + (progress === 1 ? suffix : '');
+
+                        if (progress < 1) {
+                            requestAnimationFrame(updateCount);
+                        } else {
+                            counter.textContent = target + suffix;
+                        }
+                    };
+
+                    requestAnimationFrame(updateCount);
+                });
+            };
+
+            const metricsSection = document.getElementById('metriche');
+            if (metricsSection && 'IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounters();
+                            observer.disconnect();
+                        }
+                    });
+                }, { threshold: 0.25 });
+                observer.observe(metricsSection);
+            } else {
+                animateCounters();
+            }
+
+            /* 3. TAB INTERATTIVI DEL PROGRAMMA (5 Punti + Navigazione Frecce) */
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const tabPanels = document.querySelectorAll('.tab-panel');
+
+            const activateTab = (tabBtn) => {
+                const targetId = tabBtn.getAttribute('data-tab');
+
+                tabButtons.forEach(btn => {
+                    btn.setAttribute('aria-selected', 'false');
+                    btn.classList.remove('bg-terracotta', 'text-paper', 'shadow-xs');
+                    btn.classList.add('bg-white', 'text-muted', 'border', 'border-borderwarm');
+                });
+
+                tabBtn.setAttribute('aria-selected', 'true');
+                tabBtn.classList.remove('bg-white', 'text-muted', 'border', 'border-borderwarm');
+                tabBtn.classList.add('bg-terracotta', 'text-paper', 'shadow-xs');
+
+                tabPanels.forEach(panel => {
+                    if (panel.id === `panel-${targetId}`) {
+                        panel.classList.remove('hidden');
+                        panel.classList.add('grid');
+                    } else {
+                        panel.classList.add('hidden');
+                        panel.classList.remove('grid');
+                    }
+                });
+            };
+
+            tabButtons.forEach((btn, index) => {
+                btn.addEventListener('click', () => activateTab(btn));
+
+                btn.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        const dir = e.key === 'ArrowRight' ? 1 : -1;
+                        const nextIndex = (index + dir + tabButtons.length) % tabButtons.length;
+                        tabButtons[nextIndex].focus();
+                        activateTab(tabButtons[nextIndex]);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
